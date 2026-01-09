@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Green Flag Alphabets - 2026</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f5f5f5;
+            margin: 0;
+            padding: 20px;
+            color: #333;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+        }
+        
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+            margin-bottom: 30px;
+        }
+        
+        .year-badge {
+            background-color: #3498db;
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            display: inline-block;
+            margin-bottom: 20px;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+        
+        th, td {
+            padding: 15px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+        
+        th {
+            background-color: #3498db;
+            color: white;
+        }
+        
+        tr:hover {
+            background-color: #f5f5f5;
+        }
+        
+        .phrase {
+            cursor: pointer;
+            font-weight: bold;
+            color: #2c3e50;
+            transition: color 0.3s;
+        }
+        
+        .phrase:hover {
+            color: #3498db;
+        }
+        
+        .image-container {
+            width: 100px;
+            height: 100px;
+            overflow: hidden;
+            border-radius: 10px;
+            margin: 0 auto;
+        }
+        
+        .image-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            animation: hueGlow 4s infinite alternate;
+            transition: all 2s ease;
+        }
+        
+        .image-container img:hover {
+            transform: scale(1.1);
+        }
+        
+        @keyframes hueGlow {
+            0% {
+                filter: hue-rotate(0deg) saturate(100%) brightness(100%);
+                box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+            }
+            50% {
+                filter: hue-rotate(180deg) saturate(150%) brightness(110%);
+                box-shadow: 0 0 20px rgba(52, 152, 219, 0.7);
+            }
+            100% {
+                filter: hue-rotate(360deg) saturate(120%) brightness(105%);
+                box-shadow: 0 0 10px rgba(231, 76, 60, 0.7);
+            }
+        }
+        
+        .instructions {
+            background-color: #e8f4fc;
+            padding: 15px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+        
+        .voice-indicator {
+            display: inline-block;
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            margin-left: 10px;
+            background-color: #95a5a6;
+        }
+        
+        .male {
+            background-color: #3498db;
+        }
+        
+        .female {
+            background-color: #e74c3c;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Green Flag Alphabets</h1>
+        <div class="year-badge">2026</div>
+        
+        <div class="instructions">
+            <p><strong>Paano gamitin:</strong> I-click ang mga salita o parirala upang marinig ang boses ng AI. Ang boses ay mag-aalitan sa pagitan ng lalaki at babae.</p>
+        </div>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>Bilang</th>
+                    <th>Parirala</th>
+                    <th>Larawan</th>
+                    <th>Boses</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td class="phrase" data-voice="female">Attachment</td>
+                    <td class="image-container">
+                        <img src="https://picsum.photos/seed/attachment/100/100.jpg" alt="Attachment">
+                    </td>
+                    <td><span class="voice-indicator female"></span></td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td class="phrase" data-voice="male">Ang gusto ni third party iwan si ex hanap ako iba</td>
+                    <td class="image-container">
+                        <img src="https://picsum.photos/seed/thirdparty/100/100.jpg" alt="Third Party">
+                    </td>
+                    <td><span class="voice-indicator male"></span></td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td class="phrase" data-voice="female">Agawin nyako bahala sya</td>
+                    <td class="image-container">
+                        <img src="https://picsum.photos/seed/agawin/100/100.jpg" alt="Agawin">
+                    </td>
+                    <td><span class="voice-indicator female"></span></td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td class="phrase" data-voice="male">Alibi gusto may consent</td>
+                    <td class="image-container">
+                        <img src="https://picsum.photos/seed/alibi/100/100.jpg" alt="Alibi">
+                    </td>
+                    <td><span class="voice-indicator male"></span></td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td class="phrase" data-voice="female">Acceptance</td>
+                    <td class="image-container">
+                        <img src="https://picsum.photos/seed/acceptance/100/100.jpg" alt="Acceptance">
+                    </td>
+                    <td><span class="voice-indicator female"></span></td>
+                </tr>
+                <tr>
+                    <td>6</td>
+                    <td class="phrase" data-voice="male">Anghel si third party</td>
+                    <td class="image-container">
+                        <img src="https://picsum.photos/seed/anghel/100/100.jpg" alt="Anghel">
+                    </td>
+                    <td><span class="voice-indicator male"></span></td>
+                </tr>
+                <tr>
+                    <td>7</td>
+                    <td class="phrase" data-voice="female">Away kayo ni third party iwan ex may iba pa</td>
+                    <td class="image-container">
+                        <img src="https://picsum.photos/seed/away/100/100.jpg" alt="Away">
+                    </td>
+                    <td><span class="voice-indicator female"></span></td>
+                </tr>
+                <tr>
+                    <td>8</td>
+                    <td class="phrase" data-voice="male">Alive</td>
+                    <td class="image-container">
+                        <img src="https://picsum.photos/seed/alive/100/100.jpg" alt="Alive">
+                    </td>
+                    <td><span class="voice-indicator male"></span></td>
+                </tr>
+                <tr>
+                    <td>9</td>
+                    <td class="phrase" data-voice="female">Ayoko magpatiwakal patay na si ex hanap ako iba</td>
+                    <td class="image-container">
+                        <img src="https://picsum.photos/seed/patiwakal/100/100.jpg" alt="Patiwakal">
+                    </td>
+                    <td><span class="voice-indicator female"></span></td>
+                </tr>
+                <tr>
+                    <td>10</td>
+                    <td class="phrase" data-voice="male">Alipin si ex hanap bago</td>
+                    <td class="image-container">
+                        <img src="https://picsum.photos/seed/alipin/100/100.jpg" alt="Alipin">
+                    </td>
+                    <td><span class="voice-indicator male"></span></td>
+                </tr>
+                <tr>
+                    <td>11</td>
+                    <td class="phrase" data-voice="female">Ayoko pakasalan si ex</td>
+                    <td class="image-container">
+                        <img src="https://picsum.photos/seed/pakasalan/100/100.jpg" alt="Pakasalan">
+                    </td>
+                    <td><span class="voice-indicator female"></span></td>
+                </tr>
+                <tr>
+                    <td>12</td>
+                    <td class="phrase" data-voice="male">Ang tino ni third party</td>
+                    <td class="image-container">
+                        <img src="https://picsum.photos/seed/tino/100/100.jpg" alt="Tino">
+                    </td>
+                    <td><span class="voice-indicator male"></span></td>
+                </tr>
+                <tr>
+                    <td>13</td>
+                    <td class="phrase" data-voice="female">Always</td>
+                    <td class="image-container">
+                        <img src="https://picsum.photos/seed/always/100/100.jpg" alt="Always">
+                    </td>
+                    <td><span class="voice-indicator female"></span></td>
+                </tr>
+                <tr>
+                    <td>14</td>
+                    <td class="phrase" data-voice="male">Appearance</td>
+                    <td class="image-container">
+                        <img src="https://picsum.photos/seed/appearance/100/100.jpg" alt="Appearance">
+                    </td>
+                    <td><span class="voice-indicator male"></span></td>
+                </tr>
+                <tr>
+                    <td>15</td>
+                    <td class="phrase" data-voice="female">Aasa</td>
+                    <td class="image-container">
+                        <img src="https://picsum.photos/seed/aasa/100/100.jpg" alt="Aasa">
+                    </td>
+                    <td><span class="voice-indicator female"></span></td>
+                </tr>
+                <tr>
+                    <td>16</td>
+                    <td class="phrase" data-voice="male">Aasa sila na</td>
+                    <td class="image-container">
+                        <img src="https://picsum.photos/seed/aasasila/100/100.jpg" alt="Aasa Sila">
+                    </td>
+                    <td><span class="voice-indicator male"></span></td>
+                </tr>
+                <tr>
+                    <td>17</td>
+                    <td class="phrase" data-voice="female">Adequacy</td>
+                    <td class="image-container">
+                        <img src="https://picsum.photos/seed/adequacy/100/100.jpg" alt="Adequacy">
+                    </td>
+                    <td><span class="voice-indicator female"></span></td>
+                </tr>
+                <tr>
+                    <td>18</td>
+                    <td class="phrase" data-voice="male">Axis powers</td>
+                    <td class="image-container">
+                        <img src="https://picsum.photos/seed/axis/100/100.jpg" alt="Axis Powers">
+                    </td>
+                    <td><span class="voice-indicator male"></span></td>
+                </tr>
+                <tr>
+                    <td>19</td>
+                    <td class="phrase" data-voice="female">A Party</td>
+                    <td class="image-container">
+                        <img src="https://picsum.photos/seed/party/100/100.jpg" alt="Party">
+                    </td>
+                    <td><span class="voice-indicator female"></span></td>
+                </tr>
+                <tr>
+                    <td>20</td>
+                    <td class="phrase" data-voice="male">Afraid not pero hindi kawalan si ex</td>
+                    <td class="image-container">
+                        <img src="https://picsum.photos/seed/afraid/100/100.jpg" alt="Afraid">
+                    </td>
+                    <td><span class="voice-indicator male"></span></td>
+                </tr>
+                <tr>
+                    <td>21</td>
+                    <td class="phrase" data-voice="female">Ayoko kay ex selos pala sya kami na ni bago ko</td>
+                    <td class="image-container">
+                        <img src="https://picsum.photos/seed/selos/100/100.jpg" alt="Selos">
+                    </td>
+                    <td><span class="voice-indicator female"></span></td>
+                </tr>
+                <tr>
+                    <td>22</td>
+                    <td class="phrase" data-voice="male">Adjustments positive</td>
+                    <td class="image-container">
+                        <img src="https://picsum.photos/seed/adjustments/100/100.jpg" alt="Adjustments">
+                    </td>
+                    <td><span class="voice-indicator male"></span></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const phrases = document.querySelectorAll('.phrase');
+            
+            // Check if speech synthesis is supported
+            if ('speechSynthesis' in window) {
+                phrases.forEach(phrase => {
+                    phrase.addEventListener('click', function() {
+                        const text = this.textContent;
+                        const voiceType = this.getAttribute('data-voice');
+                        
+                        // Cancel any ongoing speech
+                        window.speechSynthesis.cancel();
+                        
+                        // Create a new speech synthesis utterance
+                        const utterance = new SpeechSynthesisUtterance(text);
+                        
+                        // Set language to Filipino
+                        utterance.lang = 'tl-PH';
+                        
+                        // Set voice based on data-voice attribute
+                        const voices = window.speechSynthesis.getVoices();
+                        
+                        // Filter for Filipino voices if available, otherwise use English
+                        const filipinoVoices = voices.filter(voice => voice.lang.includes('fil') || voice.lang.includes('tl'));
+                        
+                        if (filipinoVoices.length > 0) {
+                            if (voiceType === 'male') {
+                                // Try to find a male Filipino voice
+                                const maleFilipinoVoices = filipinoVoices.filter(voice => 
+                                    voice.name.toLowerCase().includes('male') || 
+                                    voice.name.toLowerCase().includes('man')
+                                );
+                                utterance.voice = maleFilipinoVoices.length > 0 ? maleFilipinoVoices[0] : filipinoVoices[0];
+                            } else {
+                                // Try to find a female Filipino voice
+                                const femaleFilipinoVoices = filipinoVoices.filter(voice => 
+                                    voice.name.toLowerCase().includes('female') || 
+                                    voice.name.toLowerCase().includes('woman')
+                                );
+                                utterance.voice = femaleFilipinoVoices.length > 0 ? femaleFilipinoVoices[0] : filipinoVoices[0];
+                            }
+                        } else {
+                            // If no Filipino voices, use English voices
+                            if (voiceType === 'male') {
+                                const maleVoices = voices.filter(voice => 
+                                    voice.name.toLowerCase().includes('male') || 
+                                    voice.name.toLowerCase().includes('man')
+                                );
+                                utterance.voice = maleVoices.length > 0 ? maleVoices[0] : voices[0];
+                            } else {
+                                const femaleVoices = voices.filter(voice => 
+                                    voice.name.toLowerCase().includes('female') || 
+                                    voice.name.toLowerCase().includes('woman')
+                                );
+                                utterance.voice = femaleVoices.length > 0 ? femaleVoices[0] : voices[0];
+                            }
+                        }
+                        
+                        // Set pitch and rate for more natural sound
+                        utterance.pitch = voiceType === 'male' ? 0.9 : 1.1;
+                        utterance.rate = 0.9;
+                        
+                        // Speak the text
+                        window.speechSynthesis.speak(utterance);
+                        
+                        // Visual feedback
+                        this.style.color = '#e74c3c';
+                        setTimeout(() => {
+                            this.style.color = '';
+                        }, 2000);
+                    });
+                });
+                
+                // Load voices when they're ready
+                if (speechSynthesis.onvoiceschanged !== undefined) {
+                    speechSynthesis.onvoiceschanged = function() {
+                        // Voices are loaded
+                    };
+                }
+                
+                // Initial voices load
+                window.speechSynthesis.getVoices();
+            } else {
+                // Speech synthesis not supported
+                console.log('Speech synthesis is not supported in your browser.');
+                const notification = document.createElement('div');
+                notification.style.position = 'fixed';
+                notification.style.bottom = '20px';
+                notification.style.right = '20px';
+                notification.style.backgroundColor = '#e74c3c';
+                notification.style.color = 'white';
+                notification.style.padding = '10px 20px';
+                notification.style.borderRadius = '5px';
+                notification.style.zIndex = '1000';
+                notification.textContent = 'Ang speech synthesis ay hindi suportado sa iyong browser.';
+                document.body.appendChild(notification);
+                
+                setTimeout(() => {
+                    notification.style.display = 'none';
+                }, 5000);
+            }
+        });
+    </script>
+</body>
+</html>
